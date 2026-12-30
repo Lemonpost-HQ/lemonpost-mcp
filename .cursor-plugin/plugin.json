@@ -1,0 +1,15 @@
+{
+  "name": "lemonpost",
+  "displayName": "Lemonpost",
+  "version": "1.0.0",
+  "description": "Draft, schedule and publish social media posts from your editor. Connects your agent to nine social platforms over MCP.",
+  "author": {
+    "name": "Lemonpost",
+    "email": "hi@lemonpost.co"
+  },
+  "homepage": "https://lemonpost.co",
+  "repository": "https://github.com/Lemonpost-HQ/lemonpost-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "social media", "scheduling", "content calendar", "publishing", "analytics"],
+  "logo": "assets/logo.svg"
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "lemonpost": {
+      "url": "https://app.lemonpost.co/api/mcp"
+    }
+  }
+}
